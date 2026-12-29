@@ -1,0 +1,157 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.octetproof",
+    "module": "magistrate",
+    "version": "0.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.octetproof",
+          "module": "sdk",
+          "version": {
+            "requires": "4.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "magistrate-0.2.0.aar",
+          "url": "magistrate-0.2.0.aar",
+          "size": 1740648,
+          "sha512": "ad818bb1f5337f3647dfb672ebefeda32badd97c4c725529e9b8994423a08e3926932e43abc63d8e1f76d015b446af4b472a6e30c463adc49f2feda75f82abd0",
+          "sha256": "137207b924f8468751c5af77f51f6a62157f06be58981bfc842c0f639311fe71",
+          "sha1": "a7793f8f1d4c6e9aca77dd71852668c5010a0506",
+          "md5": "554da5b7177edb27f783f3c6efe2cc41"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.java.dev.jna",
+          "module": "jna",
+          "version": {
+            "requires": "5.14.0"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ],
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "jna",
+              "type": "aar",
+              "extension": "aar"
+            }
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.3"
+          }
+        },
+        {
+          "group": "androidx.security",
+          "module": "security-crypto",
+          "version": {
+            "requires": "1.1.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jspecify",
+              "module": "jspecify"
+            }
+          ]
+        },
+        {
+          "group": "com.octetproof",
+          "module": "sdk",
+          "version": {
+            "requires": "4.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "magistrate-0.2.0.aar",
+          "url": "magistrate-0.2.0.aar",
+          "size": 1740648,
+          "sha512": "ad818bb1f5337f3647dfb672ebefeda32badd97c4c725529e9b8994423a08e3926932e43abc63d8e1f76d015b446af4b472a6e30c463adc49f2feda75f82abd0",
+          "sha256": "137207b924f8468751c5af77f51f6a62157f06be58981bfc842c0f639311fe71",
+          "sha1": "a7793f8f1d4c6e9aca77dd71852668c5010a0506",
+          "md5": "554da5b7177edb27f783f3c6efe2cc41"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "magistrate-0.2.0-sources.jar",
+          "url": "magistrate-0.2.0-sources.jar",
+          "size": 31362,
+          "sha512": "be60ce0ce5b539d12935c783d324dfc5957bab99f93d3f9e17cd8256a01f3c34c240040ac4cf3c0989c9cf1095ec4cc5b264561fc77a4464923683adbe4c5d62",
+          "sha256": "013037bd33ae59a3e19157abb424e3dc59d9d42e7506b9f4fbe291624123957a",
+          "sha1": "b5d75d6f3540c00e2c87ab3a354bdc8ab93ecfab",
+          "md5": "bf366fa51f2a28881c54b2f6be88b838"
+        }
+      ]
+    }
+  ]
+}
