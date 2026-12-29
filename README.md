@@ -23,12 +23,10 @@
 
 ## What it is
 
-Most apps already use location, but they take the location a device reports as true.
-A GPS reading or an IP address is easy to fake. Octet proves where a device is, so your
-app can treat location as a fact. You can use it as a security factor, for example to
-accept a payment approval only from a phone at the office. You can also use it for
-compliance, for example to serve no one in a sanctioned country or to offer a game only
-where it is licensed.
+Many apps have to know where a user is before they allow something: a payment from a
+sanctioned country, a game in a jurisdiction where it isn't licensed, content outside
+its rights region. A GPS reading or an IP address is easy to fake, and a yes/no that
+your app reports is only as trustworthy as the device it runs on.
 
 Magistrate answers a location policy question, such as *"Is the device in a country
 under embargo?"*, with **YES**, **NO** or **UNKNOWN**, backed by evidence instead of a
@@ -72,7 +70,7 @@ claim:
 maven { url = uri("https://raw.githubusercontent.com/octetproof/octet-magistrate-android/mvn-repo") }
 
 // app/build.gradle.kts
-implementation("com.octetproof:magistrate:0.1.0")   // pulls com.octetproof:sdk transitively
+implementation("com.octetproof:magistrate:0.2.0")   // pulls com.octetproof:sdk transitively
 ```
 
 Requires `minSdk 30`. OctetSDK (`com.octetproof:sdk`) arrives transitively.
@@ -159,7 +157,7 @@ release yourself, download its assets into one directory and run
 ([cosign](https://docs.sigstore.dev/cosign/system_config/installation/) 2.x):
 
 ```sh
-V=0.1.0
+V=0.2.0
 IDENTITY="https://github.com/octetproof/octet-magistrate-android/.github/workflows/sign-release.yml@refs/tags/$V"
 cosign verify-blob --bundle SHASUMS256.txt.sigstore.json \
   --certificate-identity "$IDENTITY" \

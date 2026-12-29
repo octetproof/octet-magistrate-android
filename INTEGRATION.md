@@ -9,7 +9,7 @@
 ## Prerequisites
 
 - Android `minSdk` 30+ (OctetSDK's minimum).
-- Octet SDK 3.1.2 or later. Magistrate depends on `com.octetproof:sdk:3.1.2` and brings
+- Octet SDK 4.0.0 or later. Magistrate depends on `com.octetproof:sdk:4.0.0` and brings
   it in. Checks from a sandbox build (debug builds signed in with a sandbox token) also
   need a sandbox app registered on your license.
 - Your app registered on your Octet license. OctetSDK signs in with
@@ -198,7 +198,9 @@ for a forward-compatible passthrough.
 ## Error handling
 
 Failures throw `PolicyException`, including `NotProvisioned`, `LicenseIdUnavailable`,
-`BundleRejected(rejection)` (bad signature / malformed / stale),
+`BundleFetchFailed(detail)`, `BundleRefused(refusal, detail)` (the service refused the
+bundle: 401 / 403 / 404 / 503), `BundleRejected(rejection)` (bad signature / malformed /
+stale / wrong policy),
 `NoProofProduced(details)`, `DecideRejected(rejection, detail)`, and
 `DecideFailed(detail)`. Handle them explicitly and fail-closed.
 
